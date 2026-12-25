@@ -1,0 +1,42 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sp_outer" x1="32" y1="12" x2="32" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D8D8D8"/>
+      <stop offset="1" stop-color="#7E7E7E"/>
+    </linearGradient>
+    <linearGradient id="sp_inner" x1="32" y1="16" x2="32" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#484848"/>
+      <stop offset="1" stop-color="#222222"/>
+    </linearGradient>
+    <linearGradient id="sp_arm" x1="32" y1="6" x2="32" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#AFAFAF"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="34.5" r="19.5" fill="#000000" fill-opacity="0.26"/>
+  <rect x="29.8" y="6.5" width="4.4" height="8" rx="1.5" fill="url(#sp_arm)"/>
+  <rect x="29.8" y="49.5" width="4.4" height="8" rx="1.5" fill="url(#sp_arm)"/>
+  <rect x="6.5" y="29.8" width="8" height="4.4" rx="1.5" fill="url(#sp_arm)"/>
+  <rect x="49.5" y="29.8" width="8" height="4.4" rx="1.5" fill="url(#sp_arm)"/>
+  <path d="M42.8 11.1A23.5 23.5 0 0 1 52.9 21.2" stroke="#CFCFCF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M52.9 42.8A23.5 23.5 0 0 1 42.8 52.9" stroke="#CFCFCF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M21.2 52.9A23.5 23.5 0 0 1 11.1 42.8" stroke="#CFCFCF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M11.1 21.2A23.5 23.5 0 0 1 21.2 11.1" stroke="#CFCFCF" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="18.5" fill="url(#sp_outer)"/>
+  <circle cx="32" cy="32" r="15" fill="url(#sp_inner)"/>
+  <circle cx="32" cy="32" r="7.5" stroke="#B4B4B4" stroke-opacity="0.45" stroke-width="1.3"/>
+  <circle cx="31.2" cy="32.4" r="3.6" fill="#141414"/>
+  <circle cx="31.2" cy="32.4" r="2.3" fill="#FFFFFF"/>
+  <circle cx="23.4" cy="27.8" r="3.6" fill="#141414"/>
+  <circle cx="23.4" cy="27.8" r="2.3" fill="#EDEDED"/>
+  <circle cx="39.2" cy="25.6" r="3.6" fill="#141414"/>
+  <circle cx="39.2" cy="25.6" r="2.3" fill="#F5F5F5"/>
+  <circle cx="31.6" cy="22" r="3.4" fill="#141414"/>
+  <circle cx="31.6" cy="22" r="2.1" fill="#DCDCDC"/>
+  <circle cx="25.8" cy="39.4" r="3.6" fill="#141414"/>
+  <circle cx="25.8" cy="39.4" r="2.3" fill="#E0E0E0"/>
+  <circle cx="40.6" cy="34.8" r="3.6" fill="#141414"/>
+  <circle cx="40.6" cy="34.8" r="2.3" fill="#ECECEC"/>
+  <circle cx="35.2" cy="41.4" r="3.4" fill="#141414"/>
+  <circle cx="35.2" cy="41.4" r="2.1" fill="#D2D2D2"/>
+</svg>

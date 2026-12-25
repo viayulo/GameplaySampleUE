@@ -1,0 +1,15 @@
+#pragma once
+
+#include "CoreTypes.h"
+#include "NativeGameplayTags.h"
+
+namespace UE::MassProjectile::GASTags
+{
+	extern GAMEPLAYMASSPROJECTILEGAS_API FNativeGameplayTag SetByCaller_Projectile_Distance;
+	extern GAMEPLAYMASSPROJECTILEGAS_API FNativeGameplayTag SetByCaller_Projectile_SpeedRatio;
+	extern GAMEPLAYMASSPROJECTILEGAS_API FNativeGameplayTag SetByCaller_Projectile_PenetrationCount;
+	extern GAMEPLAYMASSPROJECTILEGAS_API FNativeGameplayTag SetByCaller_Projectile_BounceCount;
+	extern GAMEPLAYMASSPROJECTILEGAS_API FNativeGameplayTag SetByCaller_Projectile_ExplosionDistanceRatio;
+	extern GAMEPLAYMASSPROJECTILEGAS_API FNativeGameplayTag SetByCaller_Projectile_SprayStrength;
+	extern GAMEPLAYMASSPROJECTILEGAS_API FNativeGameplayTag SetByCaller_Projectile_AreaStrength;
+}

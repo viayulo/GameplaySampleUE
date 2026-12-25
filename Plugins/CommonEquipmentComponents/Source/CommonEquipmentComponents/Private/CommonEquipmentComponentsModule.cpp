@@ -1,0 +1,3 @@
+#include "CommonEquipmentComponentsModule.h"
+
+IMPLEMENT_MODULE(FCommonEquipmentComponentsModule, CommonEquipmentComponents)

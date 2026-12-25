@@ -1,0 +1,33 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rc_outer" x1="28" y1="15" x2="28" y2="57" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D8D8D8"/>
+      <stop offset="1" stop-color="#7E7E7E"/>
+    </linearGradient>
+    <linearGradient id="rc_inner" x1="28" y1="21" x2="28" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4A4A4A"/>
+      <stop offset="1" stop-color="#242424"/>
+    </linearGradient>
+    <linearGradient id="rc_arrow" x1="44" y1="8" x2="44" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#CFCFCF"/>
+    </linearGradient>
+  </defs>
+  <circle cx="28" cy="38.5" r="20.5" fill="#000000" fill-opacity="0.26"/>
+  <circle cx="28" cy="36" r="20.5" fill="url(#rc_outer)"/>
+  <circle cx="28" cy="36" r="16.2" fill="url(#rc_inner)"/>
+  <circle cx="28" cy="36" r="10.4" fill="#727272" fill-opacity="0.45" stroke="#BDBDBD" stroke-width="1.5"/>
+  <circle cx="28" cy="36" r="4.5" fill="#202020" stroke="#9A9A9A" stroke-width="1.2"/>
+  <path d="M27.8 39.2L26.8 32L31 25.5L37.4 20L45.5 12.8" stroke="#181818" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27.8 39.2L26.8 32L31 25.5L37.4 20L45.5 12.8" stroke="#F4F4F4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40.5 9.6L50.8 8.4L48.6 18.6L45.2 13.2L40.5 9.6Z" fill="#181818" fill-opacity="0.42"/>
+  <path d="M39.8 10L50 8.8L47.8 18.8L44.5 13.4L39.8 10Z" fill="url(#rc_arrow)"/>
+  <circle cx="27.8" cy="39.2" r="3.7" fill="#161616"/>
+  <circle cx="27.8" cy="39.2" r="2.3" fill="#C4C4C4"/>
+  <circle cx="26.8" cy="32" r="3.8" fill="#161616"/>
+  <circle cx="26.8" cy="32" r="2.4" fill="#DADADA"/>
+  <circle cx="31" cy="25.5" r="3.9" fill="#161616"/>
+  <circle cx="31" cy="25.5" r="2.5" fill="#EFEFEF"/>
+  <circle cx="37.4" cy="20" r="4" fill="#161616"/>
+  <circle cx="37.4" cy="20" r="2.6" fill="#FFFFFF"/>
+</svg>

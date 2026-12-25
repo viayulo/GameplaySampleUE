@@ -1,0 +1,31 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sk_top" x1="30" y1="8" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F0F0F0"/>
+      <stop offset="1" stop-color="#B6B6B6"/>
+    </linearGradient>
+    <linearGradient id="sk_left" x1="19" y1="22" x2="19" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C7C7C"/>
+      <stop offset="1" stop-color="#444444"/>
+    </linearGradient>
+    <linearGradient id="sk_shell_a" x1="46" y1="22" x2="46" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C8C8C8"/>
+    </linearGradient>
+    <linearGradient id="sk_shell_b" x1="46" y1="34" x2="46" y2="57" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DCDCDC"/>
+      <stop offset="1" stop-color="#909090"/>
+    </linearGradient>
+  </defs>
+  <path d="M30 11L52 23.5V48L30 60L8 48V23.5L30 11Z" fill="#000000" fill-opacity="0.25"/>
+  <path d="M30 22L48 31.5V46L30 55.5V22Z" fill="#2A2A2A"/>
+  <path d="M30 7.5L51 19.2L30 30.8L9 19.2L30 7.5Z" fill="url(#sk_top)"/>
+  <line x1="30" y1="7.5" x2="30" y2="30.8" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <path d="M9 21.5L28.5 32.3V55L9 44.2V21.5Z" fill="url(#sk_left)"/>
+  <line x1="9" y1="21.5" x2="28.5" y2="55" stroke="#B8B8B8" stroke-opacity="0.35" stroke-width="1.2"/>
+  <line x1="9" y1="44.2" x2="28.5" y2="32.3" stroke="#B8B8B8" stroke-opacity="0.25" stroke-width="1.2"/>
+  <path d="M35.5 34L55.5 22.8V45.8L35.5 34Z" fill="url(#sk_shell_a)"/>
+  <path d="M35.5 34L55.5 45.8L35.5 57V34Z" fill="url(#sk_shell_b)"/>
+  <path d="M35.5 34L55.5 22.8V45.8L35.5 57V34Z" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" stroke-linejoin="round"/>
+  <line x1="35.5" y1="34" x2="55.5" y2="45.8" stroke="#666666" stroke-opacity="0.55" stroke-width="1.2"/>
+</svg>
